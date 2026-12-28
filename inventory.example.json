@@ -1,0 +1,7 @@
+{
+  "site": "Demo site",
+  "devices": [
+    {"name": "Router", "host": "192.0.2.1", "ports": [22, 443]},
+    {"name": "File server", "host": "192.0.2.10", "ports": [22, 445]}
+  ]
+}
