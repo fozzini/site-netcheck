@@ -6,31 +6,34 @@
 
 ## Use
 
-Python 3.10 or later, no dependency.
+Ubuntu 22.04 or later. Nothing to install: Python 3 comes with Ubuntu.
 
 Copy `inventory.example.json`, enter your devices, then:
 
 ```bash
-python netcheck.py inventory.json -o report.md
+python3 netcheck.py inventory.json -o report.md
 ```
 
 The report separates a host that answers with its port closed, a host that does not answer and a name that does not resolve.
 
+To see what changed since the last visit, save each result and compare with it next time:
+
+```bash
+python3 netcheck.py inventory.json --previous last.json --save last.json -o report.html
+```
+
+A report in `.html` can be printed or saved as PDF from the browser.
+
 ## Tests
 
 ```bash
-pip install pytest
-pytest
+sudo apt install python3-pytest
+python3 -m pytest
 ```
 
 ## Limits
 
 TCP only. Use it on networks you are authorised to test.
-
-## Next
-
-- Comparison with the previous report
-- PDF report
 
 ## Author
 
