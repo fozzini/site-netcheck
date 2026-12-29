@@ -4,6 +4,8 @@
 
 🇫🇷 Contrôle tous les équipements d'un site à partir d'un fichier d'inventaire et écrit un rapport, pannes en premier.
 
+<p dir="rtl">🇸🇦 يفحص جميع أجهزة الموقع انطلاقًا من ملف جرد واحد، ويكتب تقريرًا تظهر فيه الأعطال أولًا.</p>
+
 ## Use
 
 Ubuntu 22.04 or later. Nothing to install: Python 3 comes with Ubuntu.
